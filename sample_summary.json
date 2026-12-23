@@ -1,0 +1,15 @@
+{
+  "total_revenue": 1416.25,
+  "orders": 6,
+  "average_order": 236.04,
+  "by_product": {
+    "Coffee Beans": 1000.0,
+    "Tea Box": 270.0,
+    "Spice Set": 146.25
+  },
+  "by_region": {
+    "Amman": 775.0,
+    "Irbid": 495.0,
+    "Aqaba": 146.25
+  }
+}
